@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>송진하 ♥ 송유정 결혼합니다</title>
+<meta name="description" content="2027년 2월 13일 토요일, CA웨딩컨벤션 (KTX천안아산역 2층)">
+<meta property="og:title" content="송진하 ♥ 송유정 결혼합니다">
+<meta property="og:description" content="2027년 2월 13일 토요일 오후 1시 · CA웨딩컨벤션 루체홀">
+<meta property="og:image" content="images/og.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbfaf7; --paper:#ffffff; --ink:#3d3d3a; --sub:#8a8a84; --line:#e7e4dc;
+    --sage:#7f9a86; --sage-d:#5f7a67; --sage-l:#eef3ef; --rose:#c98f8f;
+    --serif:'Gowun Batang', serif; --sans:'Noto Sans KR', -apple-system, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#eceae4;color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.8;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  main{max-width:480px;margin:0 auto;background:var(--bg);overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.06)}
+  img{display:block;max-width:100%}
+  section{padding:72px 28px;text-align:center}
+  .eyebrow{font-family:var(--serif);color:var(--sage);letter-spacing:.3em;font-size:12px;text-transform:uppercase;margin-bottom:10px}
+  h2{font-family:var(--serif);font-weight:400;font-size:21px;margin-bottom:32px;letter-spacing:.02em}
+  .serif{font-family:var(--serif)}
+  .muted{color:var(--sub)}
+  .divider{width:1px;height:40px;background:var(--line);margin:0 auto 28px}
+  .tbd{color:var(--rose);border-bottom:1px dashed var(--rose)}
+
+  /* fade in */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.on{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  /* cover */
+  .cover{padding:0;position:relative}
+  .cover-top{padding:56px 24px 28px}
+  .cover-date{font-family:var(--serif);font-size:15px;letter-spacing:.35em;color:var(--sage-d)}
+  .cover-day{font-size:11px;letter-spacing:.4em;color:var(--sub);margin-top:4px}
+  .cover-photo{position:relative;margin:0 24px;border-radius:200px 200px 0 0;overflow:hidden;aspect-ratio:3/4}
+  .cover-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+  .cover-names{font-family:var(--serif);font-size:24px;margin-top:30px;letter-spacing:.08em}
+  .cover-names .amp{color:var(--sage);font-size:18px;margin:0 10px}
+  .cover-place{font-size:14px;color:var(--sub);margin-top:8px;padding-bottom:56px}
+
+  /* greeting */
+  .greeting p.poem{font-family:var(--serif);font-size:16px;line-height:2.2}
+  .greet-photo{margin:40px -28px;}
+  .parents{font-family:var(--serif);font-size:16px;line-height:2.3}
+  .parents .rel{font-family:var(--sans);font-size:13px;color:var(--sub);margin:0 4px}
+  .parents b{font-weight:700;font-size:17px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 20px;border:1px solid var(--line);border-radius:22px;background:var(--paper);color:var(--ink);font:400 14px var(--sans);cursor:pointer;text-decoration:none;transition:background .2s}
+  .btn:hover,.btn:active{background:var(--sage-l)}
+  .btn.primary{background:var(--sage);border-color:var(--sage);color:#fff}
+  .btn.primary:hover{background:var(--sage-d)}
+
+  /* couple */
+  .couple{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:center}
+  .couple figure img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:100px 100px 6px 6px}
+  .couple .role{font-size:12px;color:var(--sage);letter-spacing:.2em;margin-top:14px}
+  .couple .name{font-family:var(--serif);font-size:19px;margin:2px 0 10px}
+  .couple .acts{display:flex;justify-content:center;gap:8px}
+  .icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;display:inline-flex;align-items:center;justify-content:center;color:var(--sage-d)}
+  .icon-btn svg{width:18px;height:18px}
+
+  /* calendar */
+  .when{font-family:var(--serif);font-size:17px;margin-bottom:28px}
+  .cal{max-width:320px;margin:0 auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);row-gap:8px;font-size:14px}
+  .cal-grid .h{font-size:12px;color:var(--sub);padding-bottom:6px}
+  .cal-grid .sun{color:var(--rose)}
+  .cal-grid span{height:36px;display:flex;align-items:center;justify-content:center}
+  .cal-grid .day-mark{background:var(--sage);color:#fff;border-radius:50%;width:36px;margin:0 auto;font-weight:500}
+  .dday{margin-top:30px;font-family:var(--serif);font-size:15px}
+  .dday b{color:var(--sage-d);font-size:18px}
+  .countdown{display:flex;justify-content:center;gap:10px;margin-top:18px}
+  .countdown div{width:58px;padding:8px 0;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+  .countdown strong{display:block;font:500 20px var(--serif);color:var(--sage-d)}
+  .countdown small{font-size:10px;color:var(--sub);letter-spacing:.1em}
+
+  /* gallery */
+  .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+  .gallery-grid button{border:0;padding:0;background:#ddd;cursor:pointer;aspect-ratio:1;overflow:hidden}
+  .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .gallery-grid button:hover img{transform:scale(1.04)}
+  .gallery-grid .hidden{display:none}
+  .more{margin-top:20px}
+  .lightbox{position:fixed;inset:0;background:#141412;display:none;align-items:center;justify-content:center;z-index:50;touch-action:none;overflow:hidden;user-select:none;-webkit-user-select:none}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:100%;max-height:86vh;object-fit:contain;transform-origin:center center;will-change:transform;cursor:zoom-in;-webkit-user-drag:none}
+  .lightbox.zoomed img{cursor:grab}
+  .lb-btn{position:absolute;background:none;border:0;color:#fff;font-size:30px;width:52px;height:52px;cursor:pointer;opacity:.85;z-index:2}
+  .lb-close{top:8px;right:8px}
+  .lb-prev{left:4px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:4px;top:50%;transform:translateY(-50%)}
+  .lightbox.zoomed .lb-prev,.lightbox.zoomed .lb-next,.lightbox.zoomed .lb-hint{display:none}
+  .lb-zoom{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;z-index:2}
+  .lb-zoom .lb-btn{position:static;width:40px;height:40px;font-size:22px;border:1px solid rgba(255,255,255,.3);border-radius:50%}
+  .lb-count{color:#ccc;font-size:13px;min-width:64px;text-align:center}
+  .lb-hint{position:absolute;top:22px;left:0;right:0;text-align:center;color:#888;font-size:12px;pointer-events:none}
+
+  /* location */
+  .place-name{font-family:var(--serif);font-size:19px}
+  .place-addr{font-size:14px;color:var(--sub);margin:4px 0 20px}
+  .map{margin:0 -28px;height:280px;background:#e8e8e4}
+  .map iframe{width:100%;height:100%;border:0}
+  .map-links{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);margin:0 -28px 8px}
+  .map-links a{padding:13px 0;font-size:13px;color:var(--ink);text-decoration:none;border-right:1px solid var(--line)}
+  .map-links a:last-child{border-right:0}
+  .map-links a:active{background:var(--sage-l)}
+  .route{text-align:left;margin-top:30px}
+  .route h3{font:500 14px var(--sans);color:var(--sage-d);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+  .route h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sage)}
+  .route .item{padding:18px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .route .item:last-child{border-bottom:0}
+  .route ul{list-style:none}
+  .route li{padding-left:12px;position:relative}
+  .route li::before{content:"·";position:absolute;left:0;color:var(--sub)}
+  .sketch{margin:28px 0 4px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .sketch svg{width:100%;height:auto}
+  .sketch-cap{font-size:11px;color:var(--sub);margin-top:4px}
+  .notice{margin-top:16px;padding:14px 16px;background:var(--sage-l);border-radius:10px;font-size:13px;text-align:left}
+
+  /* jeju */
+  .jeju{background:var(--sage-l)}
+  .jeju .card{background:#fff;border-radius:14px;padding:28px 20px 0;overflow:hidden}
+  .jeju .map{margin:20px -20px 0}
+  .jeju .map-links{margin:0 -20px}
+
+  /* account */
+  .acc-group{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;text-align:left}
+  .acc-group summary{list-style:none;cursor:pointer;padding:16px 20px;font-size:15px;font-weight:400;display:flex;justify-content:space-between;align-items:center}
+  .acc-group summary::-webkit-details-marker{display:none}
+  .acc-group summary::after{content:"";width:8px;height:8px;border-right:1.5px solid var(--sub);border-bottom:1.5px solid var(--sub);transform:rotate(45deg);transition:transform .25s;margin-top:-4px}
+  .acc-group[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+  .acc{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-top:1px solid var(--line);font-size:14px;gap:10px}
+  .acc .who{font-size:12px;color:var(--sub)}
+  .acc .num{font-family:var(--sans);font-weight:400;letter-spacing:.02em}
+  .acc .copy{height:32px;padding:0 12px;font-size:12px;border-radius:16px;flex-shrink:0}
+  .acc.pending .num{color:var(--sub);font-weight:300}
+
+  /* ending */
+  .ending{padding:0 0 64px}
+  .ending img{width:100%;aspect-ratio:3/4;object-fit:cover}
+  .ending p{font-family:var(--serif);font-size:16px;line-height:2.1;margin:40px 28px 28px}
+  .share{display:flex;gap:10px;justify-content:center}
+  footer{font-size:11px;color:#b5b3ac;padding:28px 0 36px;text-align:center;background:var(--bg)}
+
+  .toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%) translateY(20px);background:rgba(40,40,38,.9);color:#fff;font-size:13px;padding:10px 18px;border-radius:20px;opacity:0;pointer-events:none;transition:all .3s;z-index:60}
+  .toast.show{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<main>
+
+  <!-- ========== 표지 ========== -->
+  <section class="cover">
+    <div class="cover-top">
+      <div class="cover-date">2027 · 02 · 13</div>
+      <div class="cover-day">SATURDAY</div>
+    </div>
+    <div class="cover-photo"><img src="images/cover.jpg" alt="송진하, 송유정 웨딩 사진"></div>
+    <div class="cover-names">송진하<span class="amp">&amp;</span>송유정</div>
+    <div class="cover-place">2027년 2월 13일 토요일 오후 1시<br>CA웨딩컨벤션 루체홀</div>
+  </section>
+
+  <!-- ========== 인사말 ========== -->
+  <section class="greeting reveal">
+    <div class="eyebrow">Invitation</div>
+    <h2>소중한 분들을 초대합니다</h2>
+    <p class="poem">
+      서로 다른 계절을 걸어온 두 사람이<br>
+      이제 같은 계절을 함께 걸어가려 합니다.<br><br>
+      봄을 기다리는 2월의 어느 날,<br>
+      저희가 내딛는 첫걸음에<br>
+      따뜻한 마음으로 함께해 주신다면<br>
+      오래도록 고마움으로 간직하겠습니다.
+    </p>
+    <div class="greet-photo"><img src="images/greet.jpg" alt="" loading="lazy"></div>
+    <div class="parents">
+      송혜종 · 류춘자<span class="rel">의 차남</span><b>진하</b><br>
+      송성진 · 고미경<span class="rel">의 장녀</span><b>유정</b>
+    </div>
+  </section>
+
+  <!-- ========== 신랑 신부 ========== -->
+  <section class="reveal" style="padding-top:20px">
+    <div class="couple">
+      <figure>
+        <img src="images/groom.jpg" alt="신랑 송진하" loading="lazy">
+        <div class="role">GROOM</div>
+        <div class="name">송진하</div>
+        <div class="acts">
+          <a class="icon-btn" href="tel:01040148730" aria-label="신랑에게 전화하기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+        </div>
+      </figure>
+      <figure>
+        <img src="images/bride.jpg" alt="신부 송유정" loading="lazy">
+        <div class="role">BRIDE</div>
+        <div class="name">송유정</div>
+        <div class="acts">
+          <a class="icon-btn" href="tel:01042423894" aria-label="신부에게 전화하기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== 캘린더 ========== -->
+  <section class="reveal" style="background:var(--paper)">
+    <div class="eyebrow">Wedding Day</div>
+    <h2>2027. 02. 13</h2>
+    <div class="when">토요일 오후 1시</div>
+    <div class="cal"><div class="cal-grid" id="cal"></div></div>
+    <div class="countdown" id="countdown"></div>
+    <p class="dday" id="dday"></p>
+  </section>
+
+  <!-- ========== 갤러리 ========== -->
+  <section class="reveal" style="padding-left:16px;padding-right:16px">
+    <div class="eyebrow">Gallery</div>
+    <h2>우리의 순간들</h2>
+    <div class="gallery-grid" id="gallery"></div>
+    <button class="btn more" id="moreBtn">사진 더보기</button>
+  </section>
+
+  <!-- ========== 오시는 길 (예식) ========== -->
+  <section class="reveal" id="location">
+    <div class="eyebrow">Location</div>
+    <h2>오시는 길</h2>
+    <div class="place-name">CA웨딩컨벤션 루체홀</div>
+    <div class="place-addr">충남 아산시 배방읍 희망로 100<br>KTX천안아산역 역사 내 2층 · <a href="tel:0415209999" style="color:inherit">041-520-9999</a></div>
+    <div class="map"><iframe title="CA웨딩컨벤션 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C%20%EB%B0%B0%EB%B0%A9%EC%9D%8D%20%ED%9D%AC%EB%A7%9D%EB%A1%9C%20100&z=16&output=embed"></iframe></div>
+    <div class="map-links">
+      <a href="https://map.naver.com/p/search/CA%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98" target="_blank" rel="noopener">네이버지도</a>
+      <a href="https://map.kakao.com/link/search/CA%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98" target="_blank" rel="noopener">카카오맵</a>
+      <a href="tmap://search?name=CA%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98">티맵</a>
+    </div>
+    <button class="btn" data-copy="충청남도 아산시 배방읍 희망로 100 KTX천안아산역 2층 CA웨딩컨벤션" style="margin-top:14px">주소 복사하기</button>
+
+    <!-- 약도 (개략도) -->
+    <div class="sketch">
+      <svg viewBox="0 0 360 300" role="img" aria-label="CA웨딩컨벤션 약도: KTX천안아산역 역사 2층, 1호선 아산역과 연결통로로 이어짐">
+        <defs>
+          <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7f9a86"/></marker>
+        </defs>
+        <!-- KTX 선로 -->
+        <g stroke="#c9c6bd" stroke-width="2">
+          <line x1="20" y1="44" x2="340" y2="44"/><line x1="20" y1="52" x2="340" y2="52"/>
+        </g>
+        <g stroke="#c9c6bd" stroke-width="2" stroke-dasharray="2 6"><line x1="20" y1="48" x2="340" y2="48"/></g>
+        <text x="24" y="34" font-size="11" fill="#8a8a84">KTX · SRT 선로</text>
+        <!-- 역사 -->
+        <rect x="110" y="66" width="140" height="110" rx="10" fill="#eef3ef" stroke="#7f9a86" stroke-width="1.5"/>
+        <text x="180" y="88" font-size="12" text-anchor="middle" fill="#5f7a67" font-weight="500">KTX 천안아산역</text>
+        <rect x="124" y="98" width="112" height="40" rx="8" fill="#7f9a86"/>
+        <text x="180" y="116" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="500">2F CA웨딩컨벤션</text>
+        <text x="180" y="131" font-size="10" text-anchor="middle" fill="#fff">♥ 예식장</text>
+        <text x="180" y="160" font-size="10.5" text-anchor="middle" fill="#5f7a67">1F 선하주차장</text>
+        <line x1="128" y1="146" x2="232" y2="146" stroke="#c9d6cc" stroke-dasharray="3 3"/>
+        <!-- 아산역 -->
+        <rect x="14" y="94" width="62" height="48" rx="8" fill="#fff" stroke="#3b6fb6" stroke-width="1.5"/>
+        <text x="45" y="114" font-size="11" text-anchor="middle" fill="#3b6fb6" font-weight="500">아산역</text>
+        <text x="45" y="130" font-size="9.5" text-anchor="middle" fill="#3b6fb6">1호선·장항선</text>
+        <line x1="78" y1="118" x2="106" y2="118" stroke="#7f9a86" stroke-width="2" marker-end="url(#ar)"/>
+        <text x="92" y="88" font-size="9" text-anchor="middle" fill="#8a8a84">연결</text><text x="92" y="100" font-size="9" text-anchor="middle" fill="#8a8a84">통로</text>
+        <text x="45" y="158" font-size="9.5" text-anchor="middle" fill="#8a8a84">도보 1분</text>
+        <!-- KTX 하차 -->
+        <line x1="280" y1="56" x2="252" y2="84" stroke="#7f9a86" stroke-width="2" marker-end="url(#ar)"/>
+        <text x="300" y="80" font-size="10" text-anchor="middle" fill="#3d3d3a">KTX·SRT 하차</text>
+        <text x="300" y="94" font-size="9.5" text-anchor="middle" fill="#8a8a84">도보 2분</text>
+        <!-- 주차 -->
+        <g font-size="10" text-anchor="middle">
+          <rect x="22" y="214" width="96" height="42" rx="8" fill="#fff" stroke="#d6d2c8"/>
+          <text x="70" y="232" fill="#3d3d3a">P 광장1 · 광장2</text><text x="70" y="247" fill="#8a8a84">역 앞 주차장</text>
+          <rect x="132" y="214" width="96" height="42" rx="8" fill="#fff" stroke="#c98f8f"/>
+          <text x="180" y="232" fill="#3d3d3a">P 와이몰</text><text x="180" y="247" fill="#c98f8f">주말 추천</text>
+          <rect x="242" y="214" width="96" height="42" rx="8" fill="#fff" stroke="#c98f8f"/>
+          <text x="290" y="232" fill="#3d3d3a">P 상가협의회</text><text x="290" y="247" fill="#c98f8f">주말 추천</text>
+        </g>
+        <path d="M70 212 C70 190 130 190 150 180" fill="none" stroke="#b5b3ac" stroke-dasharray="3 4" marker-end="url(#ar)"/>
+        <path d="M180 212 L180 182" fill="none" stroke="#b5b3ac" stroke-dasharray="3 4" marker-end="url(#ar)"/>
+        <path d="M290 212 C290 190 230 190 212 180" fill="none" stroke="#b5b3ac" stroke-dasharray="3 4" marker-end="url(#ar)"/>
+        <text x="180" y="284" font-size="10" text-anchor="middle" fill="#8a8a84">주차 후 웨딩홀 로비에서 주차 등록 필수</text>
+      </svg>
+      <div class="sketch-cap">위치 관계를 단순화한 개략도입니다. 정확한 위치는 위 지도를 확인해 주세요.</div>
+    </div>
+
+    <div class="route">
+      <div class="item">
+        <h3>KTX · SRT</h3>
+        <ul>
+          <li><b>천안아산역</b> 하차 → 역사 내 2층 (도보 2분)</li>
+          <li>서울역·용산역·광명역(KTX), 수서역·동탄역(SRT)에서 바로 연결</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>지하철 · 기차</h3>
+        <ul>
+          <li>수도권 전철 <b>1호선 아산역</b> 하차 → 천안아산역 KTX 방면 연결통로 (도보 1분)</li>
+          <li>새마을호 · 무궁화호(장항선) <b>아산역</b> 하차</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>버스</h3>
+        <ul>
+          <li>천안종합터미널 → <b>990번</b> · 고속버스터미널 → <b>90번</b></li>
+          <li>단대병원 → 13번, 20번 · 직산 → 19번 · 호서대 → 순환5번</li>
+          <li>아산 방면: 21번, 80-1번, 81-1번, 777번 (아산역 하차)</li>
+          <li>서울 경부고속버스: 천안아산역(와이시티 107동 앞) 하차</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>자가용 · 주차</h3>
+        <ul>
+          <li>주소: 충남 아산시 배방읍 희망로 100 (KTX천안아산역)</li>
+          <li>역사 1층 선하주차장 · 광장1/2 · 와이몰 · 상가협의회 주차장 이용 가능</li>
+          <li>주말 11:30~14:00에는 역사 1층 선하주차장이 혼잡하니 <b>상가협의회 주차장(장재리 1770) · 와이몰 주차장(장재리 2023)</b>을 먼저 이용해 주세요</li>
+          <li>주말 예식 시간대 주차가 혼잡할 수 있어 가급적 대중교통 이용을 권해 드립니다</li>
+        </ul>
+        <div class="notice">🅿 주차하신 뒤 <b>웨딩홀 로비에서 주차 등록</b>을 꼭 해 주세요.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 제주 피로연 ========== -->
+  <section class="jeju reveal" id="jeju">
+    <div class="eyebrow">Jeju Reception</div>
+    <h2>제주 피로연 안내</h2>
+    <p class="serif" style="font-size:15px;margin-bottom:24px">
+      먼 걸음이 어려우신 제주의 어르신들과<br>지인분들을 위해 예식에 앞서 서귀포에서 작은 잔치를 마련했습니다.
+    </p>
+    <div class="card">
+      <div class="serif" style="font-size:17px">2027년 1월 23일 토요일 오전 10시부터</div>
+      <div class="muted" style="font-size:13px;margin-top:2px">시간 제한 없이 편하신 시간에 들러 주세요</div>
+      <div class="place-name" style="margin-top:14px">토평 하나로마트 2층 피로연장</div>
+      <div class="place-addr" style="margin-bottom:0">제주특별자치도 서귀포시 토평동</div>
+      <div class="map"><iframe title="제주 피로연 장소 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=%EC%84%9C%EA%B7%80%ED%8F%AC%20%ED%86%A0%ED%8F%89%20%ED%95%98%EB%82%98%EB%A1%9C%EB%A7%88%ED%8A%B8&z=15&output=embed"></iframe></div>
+      <div class="map-links">
+        <a href="https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%20%ED%86%A0%ED%8F%89%20%ED%95%98%EB%82%98%EB%A1%9C%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener">네이버지도</a>
+        <a href="https://map.kakao.com/link/search/%EC%84%9C%EA%B7%80%ED%8F%AC%20%ED%86%A0%ED%8F%89%20%ED%95%98%EB%82%98%EB%A1%9C%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener">카카오맵</a>
+        <a href="tmap://search?name=%ED%86%A0%ED%8F%89%20%ED%95%98%EB%82%98%EB%A1%9C%EB%A7%88%ED%8A%B8">티맵</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 마음 전하실 곳 ========== -->
+  <section class="reveal">
+    <div class="eyebrow">Account</div>
+    <h2>마음 전하실 곳</h2>
+    <p class="muted" style="font-size:14px;margin:-16px 0 28px">참석이 어려우신 분들을 위해 기재했습니다.<br>너그러운 마음으로 양해 부탁드립니다.</p>
+
+    <details class="acc-group">
+      <summary>신랑측 계좌번호</summary>
+      <div class="acc"><div><div class="who">신랑 송진하</div><div class="num">농협 179546-52-006268</div></div><button class="btn copy" data-copy="농협 17954652006268">복사</button></div>
+      <!-- TODO: 아버지 계좌 입력 후 class="pending" 제거 -->
+      <div class="acc pending"><div><div class="who">아버지 송혜종</div><div class="num">계좌 정보 준비 중</div></div></div>
+      <div class="acc pending"><div><div class="who">어머니 류춘자</div><div class="num">계좌 정보 준비 중</div></div></div>
+    </details>
+    <details class="acc-group">
+      <summary>신부측 계좌번호</summary>
+      <div class="acc"><div><div class="who">신부 송유정</div><div class="num">국민 9-4242-3894-53</div></div><button class="btn copy" data-copy="국민 94242389453">복사</button></div>
+      <div class="acc pending"><div><div class="who">아버지 송성진</div><div class="num">계좌 정보 준비 중</div></div></div>
+      <div class="acc pending"><div><div class="who">어머니 고미경</div><div class="num">계좌 정보 준비 중</div></div></div>
+    </details>
+  </section>
+
+  <!-- ========== 마무리 ========== -->
+  <section class="ending reveal">
+    <img src="images/ending.jpg" alt="" loading="lazy">
+    <p>함께해 주시는 모든 분들께<br>진심으로 감사드립니다.<br><br>진하 · 유정 드림</p>
+  </section>
+
+  <footer>JINHA &amp; YOOJEONG · 2027.02.13</footer>
+</main>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button class="lb-btn lb-close" aria-label="닫기">✕</button>
+  <button class="lb-btn lb-prev" aria-label="이전 사진">‹</button>
+  <img id="lbImg" alt="" draggable="false">
+  <button class="lb-btn lb-next" aria-label="다음 사진">›</button>
+  <div class="lb-zoom"><button class="lb-btn lb-out" aria-label="축소">−</button><span class="lb-count" id="lbCount"></span><button class="lb-btn lb-in" aria-label="확대">+</button></div>
+  <div class="lb-hint">두 손가락 또는 두 번 탭하여 확대</div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+  // ---------- 캘린더 ----------
+  (function(){
+    const y=2027,m=1,d=13; // 2월 (0-index)
+    const el=document.getElementById('cal');
+    ['일','월','화','수','목','금','토'].forEach((w,i)=>el.insertAdjacentHTML('beforeend',`<span class="h ${i===0?'sun':''}">${w}</span>`));
+    const first=new Date(y,m,1).getDay(), last=new Date(y,m+1,0).getDate();
+    for(let i=0;i<first;i++) el.insertAdjacentHTML('beforeend','<span></span>');
+    for(let i=1;i<=last;i++){
+      const sun=(first+i-1)%7===0;
+      el.insertAdjacentHTML('beforeend',`<span class="${i===d?'day-mark':''} ${sun&&i!==d?'sun':''}">${i}</span>`);
+    }
+    // 카운트다운 
+    const target=new Date(2027,1,13,13,0,0);
+    const cd=document.getElementById('countdown'), dd=document.getElementById('dday');
+    function tick(){
+      const diff=target-new Date();
+      if(diff<=0){cd.innerHTML='';dd.innerHTML='진하와 유정이 <b>부부</b>가 되었습니다 ♥';return;}
+      const D=Math.floor(diff/864e5),H=Math.floor(diff/36e5)%24,M=Math.floor(diff/6e4)%60,S=Math.floor(diff/1e3)%60;
+      cd.innerHTML=[[D,'DAYS'],[H,'HOUR'],[M,'MIN'],[S,'SEC']].map(([v,l])=>`<div><strong>${String(v).padStart(2,'0')}</strong><small>${l}</small></div>`).join('');
+      const now=new Date(), left=Math.round((new Date(2027,1,13)-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+      dd.innerHTML=`진하 ♥ 유정의 결혼식이 <b>${left}일</b> 남았습니다`;
+    }
+    tick(); setInterval(tick,1000);
+  })();
+
+  // ---------- 갤러리 ----------
+  const TOTAL=63, pad=i=>String(i+1).padStart(2,'0');
+  const photos=Array.from({length:TOTAL},(_,i)=>`images/gallery/${pad(i)}.jpg`);
+  const thumbs=Array.from({length:TOTAL},(_,i)=>`images/gallery/t/${pad(i)}.jpg`);
+  const SHOW=12, gal=document.getElementById('gallery');
+  thumbs.forEach((src,i)=>{
+    gal.insertAdjacentHTML('beforeend',`<button class="${i>=SHOW?'hidden':''}" data-i="${i}" aria-label="사진 ${i+1} 크게 보기"><img src="${src}" alt="" loading="lazy"></button>`);
+  });
+  const moreBtn=document.getElementById('moreBtn');
+  moreBtn.textContent=`사진 더보기 (${TOTAL}장)`;
+  moreBtn.onclick=()=>{gal.querySelectorAll('.hidden').forEach(b=>b.classList.remove('hidden'));moreBtn.remove();};
+
+  // ---------- 라이트박스 (확대·축소) ----------
+  const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbCount=document.getElementById('lbCount');
+  let cur=0, sc=1, tx=0, ty=0;
+  const MAX=4;
+  function apply(anim){lbImg.style.transition=anim?'transform .25s ease':'none';lbImg.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;lb.classList.toggle('zoomed',sc>1.01);}
+  function clamp(){
+    if(sc<=1){sc=1;tx=0;ty=0;return;}
+    const bw=lbImg.offsetWidth*sc, bh=lbImg.offsetHeight*sc;
+    const mx=Math.max(0,(bw-innerWidth)/2), my=Math.max(0,(bh-innerHeight)/2);
+    tx=Math.min(mx,Math.max(-mx,tx)); ty=Math.min(my,Math.max(-my,ty));
+  }
+  // (cx,cy) 화면 좌표를 기준으로 배율 변경
+  function zoomAt(ns,cx,cy,anim){
+    ns=Math.min(MAX,Math.max(1,ns));
+    const ox=cx-innerWidth/2, oy=cy-innerHeight/2;
+    tx=ox-(ox-tx)*(ns/sc); ty=oy-(oy-ty)*(ns/sc); sc=ns; clamp(); apply(anim);
+  }
+  function reset(){sc=1;tx=0;ty=0;apply(false);}
+  function show(i){cur=(i+TOTAL)%TOTAL;reset();lbImg.src=photos[cur];lbCount.textContent=`${cur+1} / ${TOTAL}`;}
+  function open(i){show(i);lb.classList.add('open');document.body.style.overflow='hidden';}
+  function close(){lb.classList.remove('open');document.body.style.overflow='';}
+  gal.addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.i);});
+  lb.querySelector('.lb-close').onclick=close;
+  lb.querySelector('.lb-prev').onclick=()=>show(cur-1);
+  lb.querySelector('.lb-next').onclick=()=>show(cur+1);
+  lb.querySelector('.lb-in').onclick=()=>zoomAt(sc*1.6,innerWidth/2,innerHeight/2,true);
+  lb.querySelector('.lb-out').onclick=()=>zoomAt(sc/1.6,innerWidth/2,innerHeight/2,true);
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);if(e.key==='+'||e.key==='=')zoomAt(sc*1.6,innerWidth/2,innerHeight/2,true);if(e.key==='-')zoomAt(sc/1.6,innerWidth/2,innerHeight/2,true);});
+  lb.addEventListener('wheel',e=>{e.preventDefault();zoomAt(sc*(e.deltaY<0?1.15:1/1.15),e.clientX,e.clientY,false);},{passive:false});
+
+  // 포인터: 핀치 확대, 드래그 이동, 더블탭 확대, 스와이프 넘기기
+  const pts=new Map(); let pinch=null, drag=null, lastTap=0, moved=false;
+  lb.addEventListener('pointerdown',e=>{
+    if(e.target.closest('.lb-btn'))return;
+    lb.setPointerCapture(e.pointerId); pts.set(e.pointerId,{x:e.clientX,y:e.clientY}); moved=false;
+    if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),s:sc,cx:(a.x+b.x)/2,cy:(a.y+b.y)/2};drag=null;}
+    else drag={x:e.clientX,y:e.clientY,tx,ty,sx:e.clientX};
+  });
+  lb.addEventListener('pointermove',e=>{
+    if(!pts.has(e.pointerId))return; pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pinch&&pts.size>=2){const [a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);moved=true;zoomAt(pinch.s*d/pinch.d,pinch.cx,pinch.cy,false);}
+    else if(drag){const dx=e.clientX-drag.x, dy=e.clientY-drag.y; if(Math.abs(dx)+Math.abs(dy)>6)moved=true;
+      if(sc>1){tx=drag.tx+dx;ty=drag.ty+dy;clamp();apply(false);}}
+  });
+  function up(e){
+    if(!pts.has(e.pointerId))return; pts.delete(e.pointerId);
+    if(pinch){if(pts.size<2)pinch=null; if(pts.size===1){const p=[...pts.values()][0];drag={x:p.x,y:p.y,tx,ty,sx:p.x};} return;}
+    if(drag&&sc<=1.01&&moved){const dx=e.clientX-drag.sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));}
+    else if(!moved){
+      const now=Date.now();
+      if(now-lastTap<300){zoomAt(sc>1.01?1:2.5,e.clientX,e.clientY,true);lastTap=0;}
+      else{lastTap=now; if(e.target===lb&&sc<=1.01)setTimeout(()=>{if(lastTap===now)close();},310);}
+    }
+    drag=null;
+  }
+  lb.addEventListener('pointerup',up); lb.addEventListener('pointercancel',up);
+
+  // ---------- 복사 / 공유 ----------
+  const toast=document.getElementById('toast');
+  function say(t){toast.textContent=t;toast.classList.add('show');clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove('show'),1800);}
+  async function copy(t){
+    try{await navigator.clipboard.writeText(t);}
+    catch{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}
+  }
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{await copy(b.dataset.copy);say('복사되었습니다');}));
+
+  // ---------- 스크롤 등장 ----------
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
