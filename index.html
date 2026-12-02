@@ -417,15 +417,18 @@
   })();
 
   // ---------- 갤러리 ----------
-  const TOTAL=63, pad=i=>String(i+1).padStart(2,'0');
-  const photos=Array.from({length:TOTAL},(_,i)=>`images/gallery/${pad(i)}.jpg`);
-  const thumbs=Array.from({length:TOTAL},(_,i)=>`images/gallery/t/${pad(i)}.jpg`);
-  const SHOW=12, gal=document.getElementById('gallery');
+  const TOTAL=63, pad=n=>String(n).padStart(2,'0');
+  // 처음 보이는 5줄(15장): 컨셉이 겹치지 않게 고른 사진 번호. 나머지는 원래 순서대로 뒤에 붙음
+  const FEATURED=[1,8,4, 18,22,31, 16,58,27, 59,47,53, 62,11,55];
+  const order=[...FEATURED, ...Array.from({length:TOTAL},(_,i)=>i+1).filter(n=>!FEATURED.includes(n))];
+  const photos=order.map(n=>`images/gallery/${pad(n)}.jpg`);
+  const thumbs=order.map(n=>`images/gallery/t/${pad(n)}.jpg`);
+  const SHOW=15, gal=document.getElementById('gallery');
   thumbs.forEach((src,i)=>{
     gal.insertAdjacentHTML('beforeend',`<button class="${i>=SHOW?'hidden':''}" data-i="${i}" aria-label="사진 ${i+1} 크게 보기"><img src="${src}" alt="" loading="lazy"></button>`);
   });
   const moreBtn=document.getElementById('moreBtn');
-  moreBtn.textContent=`사진 더보기 (${TOTAL}장)`;
+  moreBtn.textContent=`사진 더보기 (+${TOTAL-SHOW}장)`;
   moreBtn.onclick=()=>{gal.querySelectorAll('.hidden').forEach(b=>b.classList.remove('hidden'));moreBtn.remove();};
 
   // ---------- 라이트박스 (확대·축소) ----------
