@@ -151,6 +151,20 @@
   .share{display:flex;gap:10px;justify-content:center}
   footer{font-size:11px;color:#b5b3ac;padding:28px 0 36px;text-align:center;background:var(--bg)}
 
+  [hidden]{display:none!important}
+  /* guestbook */
+  .gb-form{display:grid;grid-template-columns:84px 1fr;gap:8px;margin-bottom:24px}
+  .gb-form input{height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:400 14px var(--sans);color:var(--ink);background:var(--bg);min-width:0}
+  .gb-form input:focus{outline:none;border-color:var(--sage)}
+  .gb-send{grid-column:1/-1}
+  .gb-send:disabled{opacity:.6}
+  .gb-list{list-style:none;text-align:left}
+  .gb-list li{padding:14px 4px;border-bottom:1px solid var(--line);font-size:14px;display:flex;gap:10px;align-items:baseline}
+  .gb-list .n{font-weight:500;color:var(--sage-d);flex-shrink:0;max-width:30%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .gb-list .m{flex:1;word-break:break-all}
+  .gb-list .d{font-size:11px;color:var(--sub);flex-shrink:0}
+  .gb-list .gb-empty{justify-content:center;color:var(--sub);border-bottom:0}
+
   .toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%) translateY(20px);background:rgba(40,40,38,.9);color:#fff;font-size:13px;padding:10px 18px;border-radius:20px;opacity:0;pointer-events:none;transition:all .3s;z-index:60}
   .toast.show{opacity:1;transform:translateX(-50%)}
 </style>
@@ -387,6 +401,21 @@
     </details>
   </section>
 
+  <!-- ========== 축하 메시지 (방명록) ========== -->
+  <section class="reveal" id="guestbook" style="background:var(--paper)" hidden>
+    <div class="eyebrow">Guestbook</div>
+    <h2>축하 한마디</h2>
+    <p class="muted" style="font-size:14px;margin:-16px 0 24px">두 사람에게 따뜻한 한 줄을 남겨 주세요</p>
+    <form class="gb-form" id="gbForm" autocomplete="off">
+      <input class="gb-name" name="name" maxlength="10" placeholder="이름" required>
+      <input class="gb-msg" name="msg" maxlength="60" placeholder="축하 메시지 (60자)" required>
+      <input name="hp" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn primary gb-send" type="submit">남기기</button>
+    </form>
+    <ul class="gb-list" id="gbList"><li class="gb-empty">메시지를 불러오는 중…</li></ul>
+    <button class="btn" id="gbMore" hidden style="margin-top:16px">메시지 더보기</button>
+  </section>
+
   <!-- ========== 마무리 ========== -->
   <section class="ending reveal">
     <img src="images/ending.jpg" alt="" loading="lazy">
@@ -512,6 +541,49 @@
     catch{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}
   }
   document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{await copy(b.dataset.copy);say('복사되었습니다');}));
+
+  // ---------- 축하 메시지 (구글 시트 연동) ----------
+  // 구글 Apps Script 웹 앱 URL. 비어 있으면 방명록 섹션이 숨겨집니다.
+  const GUESTBOOK_URL='';
+  (function(){
+    if(!GUESTBOOK_URL)return;
+    const sec=document.getElementById('guestbook'), list=document.getElementById('gbList'), more=document.getElementById('gbMore'), form=document.getElementById('gbForm');
+    sec.hidden=false;
+    const PAGE=5; let items=[], shown=PAGE;
+    const fmt=t=>{const d=new Date(t);return `${d.getMonth()+1}.${d.getDate()}`;};
+    function render(){
+      list.replaceChildren();
+      if(!items.length){const li=document.createElement('li');li.className='gb-empty';li.textContent='첫 번째 축하 메시지를 남겨 주세요';list.append(li);}
+      items.slice(0,shown).forEach(it=>{
+        const li=document.createElement('li');
+        const n=document.createElement('span');n.className='n';n.textContent=it.n;
+        const m=document.createElement('span');m.className='m';m.textContent=it.m;
+        const d=document.createElement('span');d.className='d';d.textContent=fmt(it.t);
+        li.append(n,m,d);list.append(li);
+      });
+      more.hidden=items.length<=shown;
+    }
+    async function load(){
+      try{const r=await fetch(GUESTBOOK_URL);const j=await r.json();items=j.items||[];render();}
+      catch{list.innerHTML='<li class="gb-empty">메시지를 불러오지 못했어요</li>';}
+    }
+    more.onclick=()=>{shown+=10;render();};
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      const fd=new FormData(form), name=fd.get('name').trim(), msg=fd.get('msg').trim();
+      if(!name||!msg)return;
+      const btn=form.querySelector('.gb-send');btn.disabled=true;btn.textContent='남기는 중…';
+      try{
+        const r=await fetch(GUESTBOOK_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name,msg,hp:fd.get('hp')})});
+        const j=await r.json();
+        if(!j.ok)throw new Error(j.error||'');
+        items.unshift({t:Date.now(),n:name,m:msg});shown=Math.max(shown,PAGE);render();
+        form.msg.value='';say('축하 메시지가 남겨졌어요 ♥');
+      }catch(err){say(err.message||'잠시 후 다시 시도해 주세요');}
+      finally{btn.disabled=false;btn.textContent='남기기';}
+    });
+    load();
+  })();
 
   // ---------- 스크롤 등장 ----------
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{threshold:.12});
