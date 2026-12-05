@@ -12,13 +12,13 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
   /* 제주 테마: 감귤빛 + 현무암 짙은 회색, 큰 글씨 · 높은 대비 */
   :root{
     --bg:#fbf6ee; --paper:#fff; --ink:#26231f; --sub:#5f574e; --line:#e6dccd;
     --tang:#c4561c; --tang-l:#fde9d8; --sea:#1f4e63; --sea-l:#e4eef2;
-    --serif:'Nanum Myeongjo', serif; --sans:'Noto Sans KR', -apple-system, sans-serif;
+    --serif:'Nanum Myeongjo', serif; --sans:'Nanum Myeongjo', serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -26,7 +26,7 @@
   body{background:#e9e2d6;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.75;word-break:keep-all;-webkit-font-smoothing:antialiased}
   main{max-width:480px;margin:0 auto;background:var(--bg);overflow:hidden}
   img{display:block;width:100%}
-  section{padding:48px 22px}
+  section{padding:36px 20px}
   h2{font-family:var(--serif);font-weight:800;font-size:26px;text-align:center;margin-bottom:22px;color:var(--ink)}
   h2 small{display:block;font:500 15px var(--sans);color:var(--tang);letter-spacing:.15em;margin-bottom:4px}
   .center{text-align:center}
@@ -60,9 +60,9 @@
   .btns.two{grid-template-columns:1fr 1fr}
 
   /* 인사말 */
-  .greet p{font-family:var(--serif);font-size:20px;line-height:2;text-align:center}
+  .greet p{font-family:var(--serif);font-size:19px;line-height:1.95;text-align:center}
   .photo-wide{margin:0}
-  .parents{background:var(--paper);border-radius:16px;padding:22px;text-align:center;margin-top:30px;font-size:20px;line-height:2.1}
+  .parents{background:var(--paper);border-radius:16px;padding:18px;text-align:center;margin-top:22px;font-size:20px;line-height:2.1}
   .parents b{font-size:22px}
   .parents .rel{color:var(--sub);font-size:17px;margin:0 6px}
 
@@ -74,7 +74,7 @@
   .tip{background:var(--sea-l);border-radius:14px;padding:16px 18px;margin-top:18px;font-size:17px}
 
   /* 연락하기 */
-  .call .btn{justify-content:space-between}
+  .call .btn{gap:6px;font-size:17px;padding:0 10px}
   .call .who{font-weight:500;color:var(--sub);font-size:16px}
 
   /* 계좌: 펼쳐진 상태로 크게 */
@@ -132,22 +132,14 @@
       <div><div class="lb">장소</div><div class="val">서귀포농협 하나로마트 3층<small>토평 하나로마트 · 서귀포시 516로 40</small></div></div>
     </div>
   </div>
-  <section style="padding-top:20px;padding-bottom:20px">
-    <a class="btn main" href="#map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>오시는 길 보기</a>
-  </section>
-
   <!-- 인사말 -->
   <section class="greet">
     <h2><small>INVITATION</small>인사드립니다</h2>
     <p>
-      서로 다른 계절을 걸어온 두 사람이<br>
-      이제 같은 계절을 함께 걸어가려 합니다.<br><br>
-      제주의 어르신들과<br>
-      반가운 분들을 모시고<br>
-      서귀포에서<br>
-      작은 잔치를 마련했습니다.<br><br>
-      편하신 시간에 들르셔서<br>
-      따뜻한 축하 나눠 주세요.
+      두 사람이 새 출발을 합니다.<br>
+      제주의 어르신들과 반가운 분들을 모시고<br>
+      작은 잔치를 마련했습니다.<br>
+      편하실 때 들러 축하해 주세요.
     </p>
     <div class="parents">
       송혜종 · 류춘자<span class="rel">의 아들</span><b>진하</b><br>
@@ -175,12 +167,10 @@
     <div class="tip">택시를 타시면 <b>"토평 하나로마트"</b>라고 말씀하시면 됩니다. 건물 <b>3층</b>으로 올라오세요.</div>
   </section>
 
-  <figure class="photo-wide"><img src="../images/greet.jpg" alt="" loading="lazy"></figure>
-
   <!-- 연락하기 -->
   <section class="call">
     <h2><small>CONTACT</small>연락하기</h2>
-    <div class="btns" style="margin-top:0">
+    <div class="btns two" style="margin-top:0">
       <a class="btn" href="tel:01042423894"><span><span class="who">신부</span> 송유정</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
       <a class="btn" href="tel:01040148730"><span><span class="who">신랑</span> 송진하</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
     </div>
@@ -202,10 +192,7 @@
     <div class="gallery-grid" id="gallery" hidden></div>
   </section>
 
-  <figure class="photo-wide"><img src="../images/gallery/24.jpg" alt="" loading="lazy"></figure>
-  <section class="center" style="padding-bottom:20px">
-    <p style="font-family:var(--serif);font-size:20px;line-height:2">함께해 주시는 모든 분들께<br>진심으로 감사드립니다.<br><br>진하 · 유정 드림</p>
-  </section>
+  <section class="center" style="padding-top:8px;padding-bottom:8px"><p style="font-size:20px">함께해 주셔서 감사합니다.<br>진하 · 유정 드림</p></section>
   <footer>JINHA &amp; YOOJEONG · JEJU 2027.01.23</footer>
 </main>
 
