@@ -188,8 +188,8 @@
   <!-- 사진 더 보기 (선택) -->
   <section>
     <h2><small>GALLERY</small>사진</h2>
-    <button class="btn" id="galBtn">사진 더 보기 (63장)</button>
-    <div class="gallery-grid" id="gallery" hidden></div>
+    <div class="gallery-grid" id="gallery"></div>
+    <button class="btn" id="galBtn" style="margin-top:14px">사진 더 보기</button>
   </section>
 
   <section class="center" style="padding-top:8px;padding-bottom:8px"><p style="font-size:20px">함께해 주셔서 감사합니다.<br>진하 · 유정 드림</p></section>
@@ -218,10 +218,16 @@
   const order=[...FEATURED,...Array.from({length:TOTAL},(_,i)=>i+1).filter(n=>!FEATURED.includes(n))];
   const photos=order.map(n=>`../images/gallery/${pad(n)}.jpg`);
   const gal=document.getElementById('gallery'), galBtn=document.getElementById('galBtn');
+  const SHOW=4; let expanded=false;
+  order.forEach((n,i)=>gal.insertAdjacentHTML('beforeend',`<button data-i="${i}" ${i>=SHOW?'hidden':''} aria-label="사진 ${i+1} 크게 보기"><img src="../images/gallery/t/${pad(n)}.jpg" alt="" loading="lazy"></button>`));
+  const label=()=>{galBtn.textContent=expanded?'사진 접기':`사진 더 보기 (+${TOTAL-SHOW}장)`;};
   galBtn.onclick=()=>{
-    if(!gal.children.length) order.forEach((n,i)=>gal.insertAdjacentHTML('beforeend',`<button data-i="${i}" aria-label="사진 ${i+1} 크게 보기"><img src="../images/gallery/t/${pad(n)}.jpg" alt="" loading="lazy"></button>`));
-    gal.hidden=!gal.hidden; galBtn.textContent=gal.hidden?`사진 더 보기 (${TOTAL}장)`:'사진 접기';
+    expanded=!expanded;
+    [...gal.children].forEach((b,i)=>{if(i>=SHOW)b.hidden=!expanded;});
+    label();
+    if(!expanded)gal.scrollIntoView({block:'start'});
   };
+  label();
 
   // ---------- 크게 보기 (확대·축소) ----------
   const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbCount=document.getElementById('lbCount');
