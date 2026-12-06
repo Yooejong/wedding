@@ -78,10 +78,10 @@
   .call .who{font-weight:500;color:var(--sub);font-size:16px}
 
   /* 계좌: 펼쳐진 상태로 크게 */
-  .acc{background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px 14px;margin-bottom:6px}
-  .acc .who{font-size:16px;color:var(--sub);line-height:1.3}
-  .acc .num{font-size:22px;font-weight:700;letter-spacing:.01em;margin:0 0 6px;line-height:1.3}
-  .acc .btn{min-height:42px;font-size:17px}
+  .acc{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;background:#fff;border:2px solid var(--line);border-radius:12px;padding:4px 10px;margin-bottom:4px}
+  .acc .who{grid-column:1;font-size:15px;color:var(--sub);line-height:1.2}
+  .acc .num{grid-column:1;font-size:20px;font-weight:700;letter-spacing:0;margin:0;line-height:1.25;white-space:nowrap}
+  .acc .btn{grid-column:2;grid-row:1 / span 2;width:auto;min-height:40px;padding:0 12px;font-size:16px;border-radius:10px}
 
   /* 사진 더 보기 (선택) */
   .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:6px}
@@ -137,9 +137,9 @@
   <section style="background:var(--paper)">
     <h2><small>ACCOUNT</small>마음 전하실 곳</h2>
     <p class="center" style="color:var(--sub);font-size:16px;margin:-4px 0 8px">오시기 어려우신 분들을 위해 적어 두었습니다.</p>
-    <div class="acc"><div class="who">신부 아버지 · 농협</div><div class="num">송성진 903043-52-043979</div><button class="btn" data-copy="농협 90304352043979">계좌번호 복사</button></div>
-    <div class="acc"><div class="who">신부 어머니 · 농협</div><div class="num">고미경 356-0657-0110-53</div><button class="btn" data-copy="농협 3560657011053">계좌번호 복사</button></div>
-    <div class="acc"><div class="who">신부 · 국민은행</div><div class="num">송유정 9-4242-3894-53</div><button class="btn" data-copy="국민 94242389453">계좌번호 복사</button></div>
+    <div class="acc"><div class="who">신부 아버지 · 농협</div><div class="num">송성진 903043-52-043979</div><button class="btn" data-copy="농협 90304352043979">복사</button></div>
+    <div class="acc"><div class="who">신부 어머니 · 농협</div><div class="num">고미경 356-0657-0110-53</div><button class="btn" data-copy="농협 3560657011053">복사</button></div>
+    <div class="acc"><div class="who">신부 · 국민은행</div><div class="num">송유정 9-4242-3894-53</div><button class="btn" data-copy="국민 94242389453">복사</button></div>
   </section>
 
   <!-- 사진 더 보기 (선택) -->
