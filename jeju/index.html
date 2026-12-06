@@ -22,28 +22,28 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{background:#e9e2d6;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.75;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  body{background:#e9e2d6;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.5;word-break:keep-all;-webkit-font-smoothing:antialiased}
   main{max-width:480px;margin:0 auto;background:var(--bg);overflow:hidden}
   img{display:block;width:100%}
-  section{padding:36px 20px}
-  h2{font-family:var(--serif);font-weight:800;font-size:26px;text-align:center;margin-bottom:22px;color:var(--ink)}
-  h2 small{display:block;font:500 15px var(--sans);color:var(--tang);letter-spacing:.15em;margin-bottom:4px}
+  section{padding:16px 14px}
+  h2{font-family:var(--serif);font-weight:800;font-size:26px;text-align:center;margin-bottom:8px;color:var(--ink);line-height:1.3}
+  h2 small{display:block;font:500 15px var(--sans);color:var(--tang);letter-spacing:.15em;margin-bottom:0}
   .center{text-align:center}
   [hidden]{display:none!important}
 
   /* 표지 */
   .cover{padding:0;position:relative;background:var(--sea)}
   .cover img{height:62vh;max-height:560px;object-fit:cover;object-position:center 30%}
-  .cover-text{background:var(--sea);color:#fff;text-align:center;padding:30px 20px 26px}
+  .cover-text{background:var(--sea);color:#fff;text-align:center;padding:14px 16px 14px}
   .cover-kicker{font-size:16px;letter-spacing:.2em;color:#f6c9a5}
-  .cover-parents{font-size:22px;font-weight:700;margin-top:14px}
-  .cover-title{font-family:var(--serif);font-weight:800;font-size:34px;line-height:1.3;margin:2px 0 12px}
+  .cover-parents{font-size:22px;font-weight:700;margin-top:4px;line-height:1.3}
+  .cover-title{font-family:var(--serif);font-weight:800;font-size:34px;line-height:1.25;margin:0 0 4px}
   .cover-names{font-size:20px;font-weight:500}
   .cover-names span{color:#f6c9a5;margin:0 8px}
 
   /* 한눈에 보기 */
-  .summary{background:var(--paper);border-radius:18px;box-shadow:0 4px 20px rgba(60,40,20,.08);margin:-26px 16px 0;position:relative;padding:4px 20px}
-  .row{display:flex;gap:14px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+  .summary{background:var(--paper);border-radius:18px;box-shadow:0 4px 20px rgba(60,40,20,.08);margin:-16px 10px 0;position:relative;padding:2px 16px}
+  .row{display:flex;gap:14px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
   .row:last-child{border-bottom:0}
   .row .ic{width:36px;height:36px;border-radius:50%;background:var(--tang-l);color:var(--tang);display:flex;align-items:center;justify-content:center;flex-shrink:0}
   .row .ic svg{width:19px;height:19px}
@@ -78,13 +78,13 @@
   .call .who{font-weight:500;color:var(--sub);font-size:16px}
 
   /* 계좌: 펼쳐진 상태로 크게 */
-  .acc{background:#fff;border:2px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px}
-  .acc .who{font-size:17px;color:var(--sub)}
-  .acc .num{font-size:22px;font-weight:700;letter-spacing:.01em;margin:2px 0 12px}
-  .acc .btn{min-height:50px;font-size:17px}
+  .acc{background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px 14px;margin-bottom:6px}
+  .acc .who{font-size:16px;color:var(--sub);line-height:1.3}
+  .acc .num{font-size:22px;font-weight:700;letter-spacing:.01em;margin:0 0 6px;line-height:1.3}
+  .acc .btn{min-height:42px;font-size:17px}
 
   /* 사진 더 보기 (선택) */
-  .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:18px}
+  .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:6px}
   .gallery-grid button{border:0;padding:0;background:#ddd;aspect-ratio:1;overflow:hidden;cursor:pointer;border-radius:8px}
   .gallery-grid img{height:100%;object-fit:cover}
   .lightbox{position:fixed;inset:0;background:#111;display:none;align-items:center;justify-content:center;z-index:50;touch-action:none;overflow:hidden;user-select:none;-webkit-user-select:none}
@@ -99,7 +99,7 @@
   .lb-bar .lb-btn{position:static}
   .lb-count{color:#ddd;font-size:17px;min-width:76px;text-align:center}
 
-  footer{text-align:center;font-size:14px;color:var(--sub);padding:28px 0 40px}
+  footer{text-align:center;font-size:14px;color:var(--sub);padding:8px 0 16px}
   .toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%);background:rgba(30,30,30,.92);color:#fff;font-size:18px;padding:14px 22px;border-radius:30px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:60}
   .toast.show{opacity:1}
 </style>
@@ -136,7 +136,7 @@
   <!-- 마음 전하실 곳 -->
   <section style="background:var(--paper)">
     <h2><small>ACCOUNT</small>마음 전하실 곳</h2>
-    <p class="center" style="color:var(--sub);font-size:17px;margin:-8px 0 22px">오시기 어려우신 분들을 위해 적어 두었습니다.</p>
+    <p class="center" style="color:var(--sub);font-size:16px;margin:-4px 0 8px">오시기 어려우신 분들을 위해 적어 두었습니다.</p>
     <div class="acc"><div class="who">신부 아버지 · 농협</div><div class="num">송성진 903043-52-043979</div><button class="btn" data-copy="농협 90304352043979">계좌번호 복사</button></div>
     <div class="acc"><div class="who">신부 어머니 · 농협</div><div class="num">고미경 356-0657-0110-53</div><button class="btn" data-copy="농협 3560657011053">계좌번호 복사</button></div>
     <div class="acc"><div class="who">신부 · 국민은행</div><div class="num">송유정 9-4242-3894-53</div><button class="btn" data-copy="국민 94242389453">계좌번호 복사</button></div>
@@ -146,10 +146,10 @@
   <section>
     <h2><small>GALLERY</small>사진</h2>
     <div class="gallery-grid" id="gallery"></div>
-    <button class="btn" id="galBtn" style="margin-top:14px">사진 더 보기</button>
+    <button class="btn" id="galBtn" style="margin-top:8px">사진 더 보기</button>
   </section>
 
-  <section class="center" style="padding-top:8px;padding-bottom:8px"><p style="font-size:20px">함께해 주셔서 감사합니다.<br>진하 · 유정 드림</p></section>
+  <section class="center" style="padding-top:4px;padding-bottom:0"><p style="font-size:19px">함께해 주셔서 감사합니다.<br>진하 · 유정 드림</p></section>
   <footer>JINHA &amp; YOOJEONG · JEJU 2027.01.23</footer>
 </main>
 
