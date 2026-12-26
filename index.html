@@ -546,5 +546,6 @@
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{threshold:.12});
   document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
 </script>
+<script src="audio/bgm.js" data-src="audio/bgm-main.mp3" data-color="#5f7a67"></script>
 </body>
 </html>
